@@ -13,12 +13,12 @@ Our project is currently setup with a [docs](https://github.com/cseseniordesign/
 All releases are tagged and described under [/releases](https://github.com/cseseniordesign/rna-nanostructures/releases)
 
 ## Framework
-The project is being implemented using Airavata as the back-end and and a Django implementation for the front-end.
+The project is being implemented with Airavata as the back-end and and a Django implementation for the front-end.
 
 ### Airavata
 - The framework is functional but needs to be extended to support job submission the Open Science Grid (OSG).
-    - To support job submission on the OSG, HTCondor job workflow and submission has to be supported within Airavata.
+    - To support job submission on the OSG, HTCondor job workflow and submission has to be supported as a job submission method in Airavata.
 
 ### Django
-- The front-end was implemented by the Airavata developers supporting User login, application creation, and job submissions using the Airavata API and system.
-    - The front-end needs to be modified to follow the mockups we have created on the landing page as well as eventual application page to run RNAMake
+- The Airavata Django Portal was implemented by the Airavata developers and supports User login, application creation, and job submission using the Airavata API and system.
+    - The Airavata Django Portal will be modified to incorporate the landing page design and the RNA Make application design.
