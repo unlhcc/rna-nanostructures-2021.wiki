@@ -8,3 +8,17 @@ RNAMake is a command-line only software suite for the design and analysis of RNA
 
 ## Documentation and Artifacts
 Our project is currently setup with a [docs](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/) folder where we keep relevant documentation and artifacts about the project such as the [roadmap](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/roadmap.md), [definitions](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/definitions.md), and [risk management plan](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/risk_management.md). Documents will be added to that folder as the project progresses.
+
+## Releases
+All releases are tagged and described under [/releases](https://github.com/cseseniordesign/rna-nanostructures/releases)
+
+## Framework
+The project is being implemented using Airavata as the back-end and and a Django implementation for the front-end.
+
+### Airavata
+- The framework is functional but needs to be extended to support job submission the Open Science Grid (OSG).
+    - To support job submission on the OSG, HTCondor job workflow and submission has to be supported within Airavata.
+
+### Django
+- The front-end was implemented by the Airavata developers supporting User login, application creation, and job submissions using the Airavata API and system.
+    - The front-end needs to be modified to follow the mockups we have created on the landing page as well as eventual application page to run RNAMake
