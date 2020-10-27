@@ -25,4 +25,4 @@ The project is being implemented with Airavata as the back-end and and a Django 
 
 ## Continuous Integration
 
-The project uses TravisCI to perform continuous integration, allowing us to build the project on every commit and pull request. This allows us to test our code and make sure all tests are performed on any newly changed code.
+The project uses [TravisCI](https://travis-ci.com/cseseniordesign/rna-nanostructures) to perform continuous integration, allowing us to build the project on every commit and pull request. This allows us to test our code and make sure all tests are performed on any newly changed code.
