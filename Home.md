@@ -22,3 +22,7 @@ The project is being implemented with Airavata as the back-end and and a Django 
 ### Django
 - The Airavata Django Portal was implemented by the Airavata developers and supports User login, application creation, and job submission using the Airavata API and system.
     - The Airavata Django Portal will be modified to incorporate the landing page design and the RNA Make application design.
+
+## Continuous Integration
+
+The project uses TravisCI to perform continuous integration, allowing us to build the project on every commit and pull request. This allows us to test our code and make sure all tests are performed on any newly changed code.
