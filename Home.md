@@ -12,7 +12,7 @@ Our project is currently setup with a [docs](https://github.com/cseseniordesign/
 ## Releases
 All releases are tagged and described under [/releases](https://github.com/cseseniordesign/rna-nanostructures/releases)
 
-## Framework
+## Frameworks
 The project is being implemented with Airavata as the back-end and and a Django implementation for the front-end.
 
 ### Airavata
