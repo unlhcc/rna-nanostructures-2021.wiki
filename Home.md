@@ -23,6 +23,10 @@ The project is being implemented with Airavata as the back-end and and a Django 
 - The Airavata Django Portal was implemented by the Airavata developers and supports User login, application creation, and job submission using the Airavata API and system.
     - The Airavata Django Portal will be modified to incorporate the landing page design and the RNA Make application design.
 
+## Django Components
+### PDB Validator
+The PDB validator is a python script that will take as input a PDB file and determine if the 'atom' types have error's in the middle of the lines. If the PDB file is correctly formatted then it will return True, and return False along with a helpful error message pointing to the line that needs changed within the PDB. To run this, instructions can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/tutorial/PDB_Validator.md). 
+
 ## Continuous Integration
 
 The project uses [TravisCI](https://travis-ci.com/cseseniordesign/rna-nanostructures) to perform continuous integration, allowing us to build the project on every commit and pull request. This allows us to test our code and make sure all tests are performed on any newly changed code.
