@@ -25,7 +25,7 @@ The project is being implemented with Airavata as the back-end and and a Django 
 
 ## Django Components
 ### PDB Validator
-The PDB validator is a python script that will take as input a PDB file and determine if the 'atom' types have error's in the middle of the lines. If the PDB file is correctly formatted then it will return True, and return False along with a helpful error message pointing to the line that needs changed within the PDB. To run this, instructions can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/tutorial/PDB_Validator.md). 
+The PDB validator is a Python script that takes a PDB file as input for parsing and determines if the 'atom' types have errors in their respective lines. If the PDB file is correctly formatted then it will return `True`, otherwise, it will return `False` with a descriptive error message pointing to the line that needs changed within the PDB. To run this, instructions can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/tutorial/PDB_Validator.md). 
 
 ## Continuous Integration
 
@@ -43,6 +43,7 @@ The project uses distinct testing strategies for the different frameworks.
   - A virtual machine running Ubuntu with HTCondor and an SMTP server are installed.
     - The above tools are used to run a testing pool and to send job notifications to our test email that the job monitor polls.
   - The PGA portal after spinning it up using Docker as per the testing instructions.
+    - The steps to configure the PGA Portal on a Linux environment can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/testing/pga_portal_installation_instructions.md).
     - While in the default Super Admin mode of the PGA Portal, the virtual machine compute resource is registered.
     - After disabling the Super Admin mode in the PGA Portal, the virtual machine compute resource is set up with the default gateway and set to default.
   - The Django Portal with the following configurations:
