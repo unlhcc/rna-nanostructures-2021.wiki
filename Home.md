@@ -28,10 +28,10 @@ The project is being implemented with Airavata as the back-end and and a Django 
 
 ## Django Components
 ### PDB Validator
-The PDB validator is a Python script that takes a PDB file as input for parsing and determines if the 'atom' types have errors in their respective lines. If the PDB file is correctly formatted then it will return `True`, otherwise, it will return `False` with a descriptive error message pointing to the line that needs changed within the PDB. To run this, instructions can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/tutorial/PDB_Validator.md). 
+The PDB validator is a Python script that takes a PDB file as input for parsing and determines if the 'atom' types have errors in their respective lines. If the PDB file is correctly formatted then it will return `True`, otherwise, it will return `False` with a descriptive error message pointing to the line that needs changed within the PDB. To run this, instructions can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/tutorial/PDB_Validator.md). For additional information about creating and adding validators to the Django frontend can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/dev/developing_input_validators.md).
 
 ### Output View Provider
-The Output View Provider is a component that enables visualization or interaction with the output of a job executed in the Airavata-Django Portal. This project requires implementation of a 3D molecule visualization, a table visualization, and a file download capabilities.
+The Output View Provider is a component that enables visualization or interaction with the output of a job executed in the Airavata-Django Portal. This project requires implementation of a 3D molecule visualization, a table visualization, and a file download capabilities. For additional information about  creating and adding output view providers that can be found [here](https://github.com/cseseniordesign/rna-nanostructures/blob/master/docs/dev/developing_output_viewers.md).
 - Molecule Viewer
   - The Molecule Viewer is a Vue.js component implemented to enable interaction with the PDB files produced by RNAMake after job execution. The viewer provides a drop down to enable PDB file selection by the user. The Molecule viewer implements `GLMol` to support the interactive viewer.
 - Table Viewer
