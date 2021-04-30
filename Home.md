@@ -50,7 +50,7 @@ The project uses distinct testing strategies for the different frameworks.
 ### Airavata
 - The Airavata server API system makes use of unit tests in a number of portions of the code which are run during Maven builds as well as run using Travis CI on the apache/airavata repository; however, testing the full stack of services to confirm usability of the workflow manager and job submission system does not employ any mock or unit testing. This is as set up by Apache/Airavata and consequently the testing strategy cannot be modified by the team.
 - The Airavata-HTCondor Extension is manually tested using the following components:
-  - Docker to spin up the required backend services such as the databases and credential broker.
+  - Docker to spin up the required backend services such as the databases and credential broker. **NOTE:** the database, **docker id: container_db_1**, can be exported through an mysql dump.
   - The Airavata API, job manager, and job monitor--started in the IDE.
   - A virtual machine running Ubuntu with HTCondor and an SMTP server are installed.
     - The above tools are used to run a testing pool and to send job notifications to our test email that the job monitor polls.
